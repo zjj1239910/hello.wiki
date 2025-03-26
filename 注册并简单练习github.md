@@ -3,7 +3,7 @@ Welcome to the hello wiki!
 ## 打开加速
 ## 提供邮箱
 # 简单练习github
-## 创建一个简单项目
+## 创建一个仓库
 ## 练习创建分支与合并分支
 ## fork一个感兴趣的项目
 ## 完成GitHub Desktop的安装
